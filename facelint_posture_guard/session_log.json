@@ -1,0 +1,299 @@
+[
+  {
+    "started_at": "2026-12-29T18:26:48",
+    "ended_at": "2026-12-29T18:33:40",
+    "duration_sec": 412.4,
+    "counts": {
+      "posture": 11,
+      "face_touch": 12,
+      "squeeze": 7
+    },
+    "total_alerts": 30,
+    "events": [
+      {
+        "timestamp": "2026-12-29T18:27:06",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T18:27:20",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:27:21",
+        "type": "squeeze",
+        "detail": "Pinch gesture on face"
+      },
+      {
+        "timestamp": "2026-12-29T18:27:36",
+        "type": "posture",
+        "detail": "Leaning too close, Shoulders tilted"
+      },
+      {
+        "timestamp": "2026-12-29T18:27:54",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T18:28:32",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T18:28:47",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T18:28:52",
+        "type": "squeeze",
+        "detail": "Pinch gesture on face"
+      },
+      {
+        "timestamp": "2026-12-29T18:28:55",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:29:08",
+        "type": "squeeze",
+        "detail": "Pinch gesture on face"
+      },
+      {
+        "timestamp": "2026-12-29T18:29:18",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:29:25",
+        "type": "squeeze",
+        "detail": "Pinch gesture on face"
+      },
+      {
+        "timestamp": "2026-12-29T18:29:36",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:29:53",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:30:07",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T18:30:17",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:30:22",
+        "type": "posture",
+        "detail": "Slouching / head forward, Leaning too close, Shoulders tilted"
+      },
+      {
+        "timestamp": "2026-12-29T18:30:24",
+        "type": "squeeze",
+        "detail": "Both hands converging on face"
+      },
+      {
+        "timestamp": "2026-12-29T18:30:49",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T18:31:00",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:31:05",
+        "type": "squeeze",
+        "detail": "Pinch gesture on face"
+      },
+      {
+        "timestamp": "2026-12-29T18:31:36",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:31:45",
+        "type": "posture",
+        "detail": "Slouching / head forward, Leaning too close"
+      },
+      {
+        "timestamp": "2026-12-29T18:31:51",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:32:00",
+        "type": "posture",
+        "detail": "Shoulders tilted"
+      },
+      {
+        "timestamp": "2026-12-29T18:32:06",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:32:39",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:32:54",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:33:08",
+        "type": "squeeze",
+        "detail": "Pinch gesture on face"
+      },
+      {
+        "timestamp": "2026-12-29T18:33:09",
+        "type": "posture",
+        "detail": "Leaning too close"
+      }
+    ]
+  },
+  {
+    "started_at": "2026-12-29T18:34:30",
+    "ended_at": "2026-12-29T18:36:59",
+    "duration_sec": 148.6,
+    "counts": {
+      "posture": 6,
+      "face_touch": 1,
+      "squeeze": 1
+    },
+    "total_alerts": 8,
+    "events": [
+      {
+        "timestamp": "2026-12-29T18:34:49",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T18:35:59",
+        "type": "squeeze",
+        "detail": "Pinch gesture on face"
+      },
+      {
+        "timestamp": "2026-12-29T18:36:01",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T18:36:02",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T18:36:24",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T18:36:29",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T18:36:34",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T18:36:55",
+        "type": "posture",
+        "detail": "Slouching / head forward, Leaning too close"
+      }
+    ]
+  },
+  {
+    "started_at": "2026-12-29T19:11:23",
+    "ended_at": "2026-12-29T19:14:11",
+    "duration_sec": 168.5,
+    "counts": {
+      "posture": 4,
+      "face_touch": 3,
+      "squeeze": 1
+    },
+    "total_alerts": 8,
+    "events": [
+      {
+        "timestamp": "2026-12-29T19:12:10",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T19:12:18",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T19:12:27",
+        "type": "squeeze",
+        "detail": "Pinch gesture on face"
+      },
+      {
+        "timestamp": "2026-12-29T19:12:40",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T19:13:02",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T19:13:23",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-29T19:13:25",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      },
+      {
+        "timestamp": "2026-12-29T19:13:47",
+        "type": "posture",
+        "detail": "Leaning too close"
+      }
+    ]
+  },
+  {
+    "started_at": "2026-12-30T10:18:50",
+    "ended_at": "2026-12-30T10:19:43",
+    "duration_sec": 53.6,
+    "counts": {
+      "posture": 1,
+      "face_touch": 1,
+      "squeeze": 1
+    },
+    "total_alerts": 3,
+    "events": [
+      {
+        "timestamp": "2026-12-30T10:19:27",
+        "type": "posture",
+        "detail": "Slouching / head forward"
+      },
+      {
+        "timestamp": "2026-12-30T10:19:35",
+        "type": "squeeze",
+        "detail": "Pinch gesture on face"
+      },
+      {
+        "timestamp": "2026-12-30T10:19:41",
+        "type": "face_touch",
+        "detail": "Fingertip remained inside face region"
+      }
+    ]
+  }
+]
